@@ -1,0 +1,48 @@
+College Attendance Tracker with Face Recognition
+Built an end-to-end attendance system using Python and OpenCV. Designed a backend to manage student records and daily attendance with validation and reporting. Implemented LBPH-based face recognition to automatically identify students via webcam and mark attendance. Followed modular architecture, data preprocessing, and version control best practices.
+
+| Skill               | Proof                                    |
+| ------------------- | ---------------------------------------- |
+| Backend engineering | Attendance logic, validation             |
+| Data modeling       | students.csv vs attendance.csv           |
+| Problem solving     | Fixed real errors step by step           |
+| System design       | Backend + Face module separation         |
+| Computer vision     | OpenCV LBPH                              |
+| Debugging           | Python version, OpenCV contrib, resizing |
+| Professional habits | venv, clean structure                    |
+
+You built a complete software system:
+
+📁 Clean project structure
+
+🧠 Backend logic
+
+Students master data
+
+Attendance transactions
+
+Duplicate prevention
+
+Reports
+
+🤖 Face recognition (OpenCV LBPH)
+
+Data preparation
+
+Model training
+
+Live recognition via webcam
+
+🔗 Integration
+
+Face → student_id → backend → CSV
+
+🧰 Professional setup
+
+Python 3.11
+
+Virtual environment
+
+Correct dependency handling
+
+Git-ready project
