@@ -63,3 +63,9 @@ college-attendance-tracker/
 - Handling real-world errors and debugging Python environments
 - Managing dependencies using virtual environments
 - Writing clean, structured, and maintainable code
+
+## Demo
+
+- Run the face recognition module
+- Look into `attendance.csv` for auto-marked attendance
+- Press `q` to stop the webcam
